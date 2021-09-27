@@ -1,3 +1,5 @@
+ueversionator is a tool that downloads UE engine archives from the Internet (for the custom engine version specified in your project file), extracts them to a user specified engine install folder, and then registers them for use with your Unreal project.
+
 # Features
 
 * Fast archive extraction (7z recommended)
